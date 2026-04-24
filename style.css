@@ -56,3 +56,7 @@ body{
 .card:hover{
     background-color: rosybrown;
 }
+.card:has(input:checked){
+    border: 2px solid #5500ff;
+    box-shadow: 0 0 25px #5500ff;
+}
